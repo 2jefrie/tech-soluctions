@@ -1,0 +1,352 @@
+body{
+    margin: 0;
+    padding: 120px 20px 40px 20px;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #0a0f1f,
+        #1a2a4f,
+        #1e3c72
+    );
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+.contenedor-general{
+    max-width: 1300px;
+    margin: auto;
+}
+h1{
+   text-align: center;
+    color: white;
+    font-size: 36px;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+.formulario-busqueda{
+
+    background: rgba(255,255,255,0.97);
+
+    padding: 30px;
+
+    border-radius: 18px;
+
+    margin-bottom: 30px;
+
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.18);
+
+    border-top: 6px solid #0b3b4a;
+}
+
+.filtros{
+
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 20px;
+}
+
+.campo{
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+label{
+
+    margin-bottom: 8px;
+
+    color: #2f3640;
+
+    font-weight: 600;
+}
+
+input,
+select{
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+    border: 1px solid #ced6e0;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+
+    background: white;
+}
+
+input:focus,
+select:focus{
+
+    outline: none;
+
+    border-color: #0b3b4a;
+
+    box-shadow: 0px 0px 6px rgba(11,59,74,0.15);
+}
+
+.botones{
+
+    margin-top: 25px;
+
+    display: flex;
+
+    gap: 15px;
+}
+
+.btn-buscar,
+.btn-refrescar{
+
+    padding: 12px 25px;
+
+    border-radius: 10px;
+
+    border: none;
+
+    text-decoration: none;
+
+    color: white;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.btn-buscar{
+
+    background: #0b3b4a;
+}
+
+.btn-buscar:hover{
+
+    background: #14566b;
+
+    transform: translateY(-2px);
+}
+
+.btn-refrescar{
+
+    background: #636e72;
+}
+
+.btn-refrescar:hover{
+
+    background: #2d3436;
+
+    transform: translateY(-2px);
+}
+
+.hoja-servicio{
+
+    background: rgba(255,255,255,0.97);
+
+    border-radius: 18px;
+
+    margin-bottom: 25px;
+
+    overflow: hidden;
+
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.18);
+
+    border-top: 6px solid #0b3b4a;
+}
+
+summary{
+
+    padding: 22px;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    color: #0b3b4a;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    list-style: none;
+}
+
+.estado{
+
+    background: #0b3b4a;
+
+    color: white;
+
+    padding: 8px 15px;
+
+    border-radius: 30px;
+
+    font-size: 13px;
+}
+
+.contenido-hoja{
+
+    padding: 25px;
+}
+
+.grid{
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 25px;
+}
+
+.bloque{
+
+    background: #f8f9fa;
+
+    border-radius: 14px;
+
+    padding: 20px;
+
+    border: 1px solid #dcdde1;
+}
+
+.bloque h2{
+
+    margin-top: 0;
+
+    color: #0b3b4a;
+
+    font-size: 19px;
+
+    border-bottom: 2px solid #dfe6e9;
+
+    padding-bottom: 8px;
+}
+
+.bloque p{
+
+    margin: 10px 0;
+
+    color: #2f3640;
+
+    line-height: 1.5;
+}
+
+.pago{
+
+    margin-top: 25px;
+}
+
+.pago-grid{
+
+    display: grid;
+
+    grid-template-columns: repeat(5,1fr);
+
+    gap: 20px;
+}
+
+.acciones{
+
+    margin-top: 25px;
+
+    display: flex;
+
+    gap: 15px;
+}
+
+.btn-modificar,
+.btn-cancelar{
+
+    padding: 12px 22px;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    color: white;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.btn-modificar{
+
+    background: #0984e3;
+}
+
+.btn-modificar:hover{
+
+    background: #74b9ff;
+
+    transform: translateY(-2px);
+}
+
+.btn-cancelar{
+
+    background: #d63031;
+}
+
+.btn-cancelar:hover{
+
+    background: #ff7675;
+
+    transform: translateY(-2px);
+}
+
+@media(max-width: 1000px){
+
+    .grid{
+
+        grid-template-columns: 1fr;
+    }
+
+    .pago-grid{
+
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .filtros{
+
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 700px){
+
+    body{
+
+        padding: 110px 10px 20px 10px;
+    }
+
+    .filtros{
+
+        grid-template-columns: 1fr;
+    }
+
+    .pago-grid{
+
+        grid-template-columns: 1fr;
+    }
+
+    .acciones{
+
+        flex-direction: column;
+    }
+
+    .botones{
+
+        flex-direction: column;
+    }
+
+    h1{
+
+        font-size: 28px;
+    }
+}
